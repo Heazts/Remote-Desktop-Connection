@@ -37,7 +37,7 @@ Nada funcionou. A solução definitiva veio com um instalador oficial da Microso
 
 **SHA-256 oficial:**
 
-`5F8D6C736CAAB6BFBB9A1AE3897781B8694EA8607750AA192AADA8DADBF7931`
+`45F8D6C736CAAB6BFBB9A1AE3897781B8694EA8607750AA192AADA8DADBF7931`
 
 **Como verificar no PowerShell:**
 ```powershell
